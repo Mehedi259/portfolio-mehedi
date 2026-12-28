@@ -38,7 +38,7 @@ export const experience: Experience[] = [
     points: [
       "Sole developer for the company's whole product range — front end, back end and mobile apps.",
       "Built Hello Oman Sheba, a jobs, housing and marketplace platform for Bangladeshi expats in Oman — nearly 10,000 users in about a month.",
-      "Shipped Flutter apps for Musafly (travel), Probash Mart (e-commerce) and Hello Carry.",
+      "Shipped Flutter apps for Hello Probash Sheba (both stores), Probash Mart (e-commerce) and Hello Carry.",
       "Built and maintain 10+ Next.js / React websites and admin dashboards: news portals, e-commerce, travel and booking.",
     ],
   },
@@ -87,16 +87,41 @@ export const webProjects: WebProject[] = [
     name: "Hello Oman Sheba",
     category: "Community platform · solo build",
     description:
-      "Jobs, housing, vehicles, marketplace, Q&A and service directory for Bangladeshi expats in Oman, with web, admin dashboard and Flutter apps.",
-    image: "/projects/hello-oman-sheba.jpg",
+      "Jobs, housing, vehicles, marketplace, Q&A and service directory for Bangladeshi expats in Oman, with web, admin dashboard and Flutter apps on both stores.",
+    image: "/projects/covers/hello-oman-sheba.jpg",
     url: "https://helloprobashsheba.com/",
     stack: ["Next.js", "Flutter", "Django REST", "Admin dashboard"],
+  },
+  {
+    name: "Al Falaq Real Estate",
+    category: "Real estate · website + ERP",
+    description:
+      "Bangla and English public website for a Dhaka real estate company, with an ERP admin dashboard and backend behind it.",
+    image: "/projects/covers/al-falaq-real-estate.jpg",
+    url: "https://alfalaqrealestateltd.com/",
+    stack: ["Next.js", "TypeScript", "ERP dashboard"],
+  },
+  {
+    name: "CDF Studio",
+    category: "B2B manufacturing",
+    description: "Website for a clothing manufacturing partner that serves startup fashion brands, with motion and 3D visuals.",
+    image: "/projects/covers/cdf-studio.jpg",
+    url: "https://cdfstudio.info/",
+    stack: ["Next.js", "Framer Motion", "Three.js"],
+  },
+  {
+    name: "Johir Tailors ERP",
+    category: "ERP system",
+    description: "Business management dashboard for a tailoring shop: orders, customers and day-to-day operations in one place.",
+    image: "/projects/covers/johir-tailors-erp.jpg",
+    url: "https://johir-tailors-dashboard.vercel.app/",
+    stack: ["Next.js", "TypeScript", "Admin dashboard"],
   },
   {
     name: "Booking Sylhet",
     category: "Travel booking",
     description: "Flight and hotel booking for Sylhet with partner resorts, promo codes and bKash payments.",
-    image: "/projects/booking-sylhet.jpg",
+    image: "/projects/covers/booking-sylhet.jpg",
     url: "https://bookingsylhet.com/",
     stack: ["Next.js", "TypeScript", "Admin dashboard"],
   },
@@ -104,7 +129,7 @@ export const webProjects: WebProject[] = [
     name: "Probash Mart",
     category: "E-commerce",
     description: "Online store for authentic products with categories, cart and admin dashboard, plus a Flutter app.",
-    image: "/projects/probashmart.jpg",
+    image: "/projects/covers/probash-mart.jpg",
     url: "https://probashmart.com/",
     stack: ["Next.js", "Django REST", "Flutter"],
   },
@@ -112,7 +137,7 @@ export const webProjects: WebProject[] = [
     name: "Food Doctor",
     category: "AI health app · landing site",
     description: "Marketing site for the Doctor Food AI nutrition app — personalized meal plans and AI food scanning.",
-    image: "/projects/food-doctor.jpg",
+    image: "/projects/covers/food-doctor.jpg",
     url: "https://food-doctor-website.vercel.app/",
     stack: ["Next.js", "Tailwind", "Flutter app"],
   },
@@ -120,7 +145,7 @@ export const webProjects: WebProject[] = [
     name: "Hello Probash",
     category: "News portal",
     description: "Bangla news site for the Oman expat community with video, e-paper and an editor dashboard.",
-    image: "/projects/hello-probash.jpg",
+    image: "/projects/covers/hello-probash.jpg",
     url: "https://helloprobash.com/",
     stack: ["Next.js", "Admin dashboard", "SEO"],
   },
@@ -128,7 +153,7 @@ export const webProjects: WebProject[] = [
     name: "Hello Desh",
     category: "News portal",
     description: "National Bangla news portal with categories, weather widget and newsroom dashboard.",
-    image: "/projects/hello-desh.jpg",
+    image: "/projects/covers/hello-desh.jpg",
     url: "https://hellodesh.com/",
     stack: ["React", "Vite", "Django REST"],
   },
@@ -136,40 +161,37 @@ export const webProjects: WebProject[] = [
     name: "Fish Market",
     category: "E-commerce",
     description: "Fresh fish & seafood marketplace for Bangladesh and Europe with product catalog and admin.",
-    image: "/projects/fish-sell.jpg",
+    image: "/projects/covers/fish-market.jpg",
     url: "https://fish-sell-ecommerce.vercel.app/",
     stack: ["Next.js", "TypeScript"],
-  },
-  {
-    name: "Musa Emon — Founder Site",
-    category: "Personal brand site",
-    description: "Portfolio for a founder running 10+ ventures across media, travel and technology.",
-    image: "/projects/musaemon.jpg",
-    url: "https://musaemon.com/",
-    stack: ["React", "Vite", "Tailwind"],
-  },
-  {
-    name: "Musafly",
-    category: "Travel platform",
-    description: "Flights, tours, Umrah packages and visa help — website, admin dashboard, backend and Flutter app.",
-    image: "/projects/musafly.jpg",
-    url: "https://musafly.com/",
-    stack: ["Next.js", "Django REST", "Flutter"],
   },
 ];
 
 export type AppProject = {
   name: string;
   description: string;
+  image: string;
   tags: string[];
   links: { label: string; url: string }[];
 };
 
 export const appProjects: AppProject[] = [
   {
+    name: "RightRoute",
+    description:
+      "Navigation for heavy-haul truck drivers in the US: AI turns DOT permit directions into GPS-guided routes with voice guidance and offline access. App, backend, admin and team dashboards.",
+    image: "/projects/covers/rightroute.jpg",
+    tags: ["Flutter", "Django", "AI / OCR", "Maps"],
+    links: [
+      { label: "App Store", url: "https://apps.apple.com/us/app/rightroute/id6836369750" },
+      { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.rightroutes.running" },
+    ],
+  },
+  {
     name: "Doctor Food",
     description:
       "AI dietary management SaaS: AI food & menu scanner, personalized diet profiles, 30+ languages, subscriptions and in-app purchases.",
+    image: "/projects/covers/doctor-food.jpg",
     tags: ["Flutter", "Django REST", "OpenAI", "IAP"],
     links: [
       { label: "App Store", url: "https://apps.apple.com/us/app/dr-food/id6766101323" },
@@ -177,8 +199,35 @@ export const appProjects: AppProject[] = [
     ],
   },
   {
+    name: "Hello Probash Sheba",
+    description: "Mobile app for the Hello Oman Sheba platform — jobs, housing, marketplace and community for expats. 10K+ downloads on Google Play.",
+    image: "/projects/covers/hello-probash-sheba-app.jpg",
+    tags: ["Flutter", "REST API", "Push notifications"],
+    links: [
+      { label: "App Store", url: "https://apps.apple.com/app/id6808206683" },
+      { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.sheba.hellow_oman_sheba_app" },
+    ],
+  },
+  {
+    name: "Chesera",
+    description:
+      "AI texting assistant for real estate agents: answers new leads by text around the clock, scores them hot, warm or cold, and lets the agent step in any time.",
+    image: "/projects/covers/chesera.jpg",
+    tags: ["Flutter", "Django REST", "OpenAI", "Twilio"],
+    links: [{ label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.chesera.app" }],
+  },
+  {
+    name: "A Muslim Matchmaker",
+    description:
+      "Marriage-focused matchmaking app with Wali involvement, private photos until mutual interest, chat and an admin dashboard.",
+    image: "/projects/covers/a-muslim-matchmaker.jpg",
+    tags: ["Flutter", "Django", "Chat", "Subscriptions"],
+    links: [{ label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.muslimmatchmaker.app" }],
+  },
+  {
     name: "HelpMeSpeak",
     description: "AI translator for travelers — real-time voice translation, AI chat assistant and phrasebook.",
+    image: "/projects/covers/helpmespeak.jpg",
     tags: ["Flutter", "AI", "Speech"],
     links: [
       { label: "App Store", url: "https://apps.apple.com/us/app/helpmespeak-ai-translator/id6758175527" },
@@ -186,14 +235,9 @@ export const appProjects: AppProject[] = [
     ],
   },
   {
-    name: "Hello Probash Sheba",
-    description: "Mobile app for the Hello Oman Sheba platform — jobs, housing, marketplace and community for expats.",
-    tags: ["Flutter", "REST API", "Push notifications"],
-    links: [{ label: "Website", url: "https://helloprobashsheba.com/" }],
-  },
-  {
     name: "Menu Sidekick",
     description: "Scans restaurant menus with OCR and uses AI to flag dishes against your diet, allergies and conditions. US client.",
+    image: "/projects/covers/menu-sidekick.jpg",
     tags: ["Flutter", "OCR", "AI"],
     links: [],
   },
@@ -201,30 +245,35 @@ export const appProjects: AppProject[] = [
     name: "Adelaide Plumber Service",
     description:
       "Field-service app + Django REST backend with JWT, WebSockets (Channels + Redis), Celery jobs and a React admin console.",
+    image: "/projects/covers/adelaide-plumber-service.jpg",
     tags: ["Flutter", "Django", "WebSockets", "React"],
     links: [{ label: "GitHub", url: "https://github.com/Mehedi259/Plumber" }],
   },
   {
     name: "Task Mama",
     description: "AI-powered task management — smart task suggestions and an AI chat assistant for planning.",
+    image: "/projects/covers/task-mama.jpg",
     tags: ["Flutter", "AI"],
     links: [{ label: "Website", url: "https://www.taskmama.app/" }],
   },
   {
     name: "ChefStarz",
     description: "Cooking app built with the Sparktech team and launched on the Apple App Store.",
+    image: "/projects/covers/chefstarz.jpg",
     tags: ["Flutter", "iOS"],
     links: [],
   },
   {
     name: "IYWT — Student Visa",
     description: "Visa application tracking with face detection and fingerprint authentication.",
+    image: "/projects/covers/iywt-student-visa.jpg",
     tags: ["Flutter", "Biometrics"],
     links: [{ label: "GitHub", url: "https://github.com/Mehedi259/Student_Visa_Processing_Application" }],
   },
   {
     name: "one-click-drf",
     description: "Open-source CLI that scaffolds a production-ready Django REST backend with Docker, CI/CD, Sentry and Terraform.",
+    image: "/projects/covers/one-click-drf.jpg",
     tags: ["Python", "Open source", "PyPI"],
     links: [{ label: "PyPI", url: "https://pypi.org/project/one-click-drf/" }],
   },
