@@ -202,7 +202,7 @@ function Work() {
         {webProjects.map((p) => (
           <motion.a {...fade} key={p.name} href={p.url} target="_blank" rel="noreferrer" className="group glass overflow-hidden rounded-2xl transition hover:-translate-y-1 hover:shadow-2xl hover:shadow-violet-900/40">
             <div className="relative aspect-[16/10] overflow-hidden bg-neutral-900">
-              <Image src={p.image} alt={`${p.name} screenshot`} fill sizes="(min-width:1024px) 33vw, (min-width:768px) 50vw, 100vw" className="object-cover object-top transition duration-500 group-hover:scale-105" />
+              <Image src={p.image} alt={`${p.name} cover`} fill sizes="(min-width:1024px) 33vw, (min-width:768px) 50vw, 100vw" className="object-cover transition duration-500 group-hover:scale-105" />
             </div>
             <div className="p-5">
               <p className="mb-1 text-xs font-medium uppercase tracking-wider text-violet-400">{p.category}</p>
@@ -224,17 +224,17 @@ function Apps() {
     <Section id="apps" eyebrow="Mobile & backend" title="Apps and systems">
       <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
         {appProjects.map((a) => (
-          <motion.div {...fade} key={a.name} className="glass flex flex-col rounded-2xl p-6 transition hover:bg-white/[0.07]">
-            <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-violet-600 to-fuchsia-600">
-              <Smartphone size={20} />
+          <motion.div {...fade} key={a.name} className="glass flex flex-col overflow-hidden rounded-2xl transition hover:bg-white/[0.07]">
+            <div className="relative aspect-[16/10] overflow-hidden bg-neutral-900">
+              <Image src={a.image} alt={`${a.name} cover`} fill sizes="(min-width:1024px) 33vw, (min-width:768px) 50vw, 100vw" className="object-cover" />
             </div>
-            <h3 className="mb-2 text-lg font-semibold">{a.name}</h3>
-            <p className="mb-4 flex-1 text-sm text-neutral-400">{a.description}</p>
-            <div className="mb-4 flex flex-wrap gap-2">
+            <h3 className="mb-2 px-6 pt-5 text-lg font-semibold">{a.name}</h3>
+            <p className="mb-4 flex-1 px-6 text-sm text-neutral-400">{a.description}</p>
+            <div className={`flex flex-wrap gap-2 px-6 ${a.links.length > 0 ? "mb-4" : "pb-6"}`}>
               {a.tags.map((t) => <span key={t} className="rounded-full bg-white/5 px-2.5 py-1 text-xs text-neutral-300">{t}</span>)}
             </div>
             {a.links.length > 0 && (
-              <div className="flex flex-wrap gap-2">
+              <div className="flex flex-wrap gap-2 px-6 pb-6">
                 {a.links.map((l) => (
                   <a key={l.url} href={l.url} target="_blank" rel="noreferrer" className="flex items-center gap-1 rounded-full border border-white/10 px-3 py-1.5 text-xs font-medium hover:border-violet-400 hover:text-violet-300">
                     {l.label} <ArrowUpRight size={12} />
